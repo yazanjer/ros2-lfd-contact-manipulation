@@ -1,0 +1,13 @@
+{
+  "expert_success": 0.98,
+  "demos": 150,
+  "steps": 6152,
+  "force_aware": {
+    "success": 0.74,
+    "final_dist_m": 0.0936644266786478
+  },
+  "force_blind": {
+    "success": 0.58,
+    "final_dist_m": 0.15577271674520532
+  }
+}
